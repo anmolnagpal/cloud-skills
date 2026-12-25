@@ -1,6 +1,6 @@
 # ☁️ Cloud Cost & Security Skills
 
-> **64 production-ready AI skills** for cloud cost optimization and security — built for [OpenClaw.ai](https://openclaw.ai) + [Claude](https://anthropic.com), designed to use and sell.
+> **This repo has moved.** The published skills are now in [devops-skills](https://github.com/anmolnagpal/devops-skills/tree/main/clawhub). This repo is archived and no longer updated.
 
 ---
 
